@@ -1,0 +1,2 @@
+# AnalisarLexico
+Projeto Acadêmico
