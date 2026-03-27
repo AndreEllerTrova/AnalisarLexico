@@ -1,0 +1,28 @@
+3 4 +
+
+# multiplicação direta
+5 6 *
+
+# combina os dois primeiros resultados
+0 RES 1 RES *
+
+# divide por 2
+2 RES 2 /
+
+# soma com constante
+3 RES 8 +
+
+# pega o resto
+4 RES 10 %
+
+# potência
+5 RES 2 ^
+
+# soma grande
+6 RES 100 +
+
+# divisão inteira
+7 RES 5 //
+
+# resultado final
+8 RES 2 *

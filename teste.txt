@@ -1,0 +1,29 @@
+# soma básica
+10 5 +
+
+# multiplicação
+8 2 *
+
+# usando resultados anteriores
+0 RES 1 RES +
+
+# dobra o valor
+2 RES 2 *
+
+# divisão simples
+3 RES 2 /
+
+# subtração
+4 RES 5 -
+
+# resto
+5 RES 4 %
+
+# potência
+6 RES 3 ^
+
+# soma com valor direto
+7 RES 10 +
+
+# divisão inteira
+8 RES 3 //

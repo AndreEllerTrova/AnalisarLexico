@@ -1,0 +1,29 @@
+# salva valor
+10 MEM
+
+# usa MEM
+MEM 5 +
+
+# atualiza MEM
+3 MEM
+
+# usa de novo
+MEM 4 *
+
+# soma resultados anteriores
+1 RES 3 RES +
+
+# divide
+4 RES 3 /
+
+# potência
+5 RES 2 ^
+
+# resto
+6 RES 7 %
+
+# mistura com MEM
+7 RES MEM +
+
+# final
+8 RES 2 *
